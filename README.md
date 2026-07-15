@@ -1,4 +1,9 @@
-# Smart Traffic Light Controller with Emergency Vehicle Priority
+# 🚦 Smart Traffic Light Controller with Emergency Vehicle Priority
+
+![Verilog](https://img.shields.io/badge/HDL-Verilog-blue?style=flat-square)
+![Vivado](https://img.shields.io/badge/Tool-Xilinx%20Vivado-orange?style=flat-square)
+![FPGA](https://img.shields.io/badge/Target-Artix--7-green?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat-square)
 
 A Verilog HDL implementation of a 4-way intersection traffic light controller, built on a synchronous Finite State Machine (FSM). The controller manages standard Red → Green → Yellow cycling and preempts normal operation to grant immediate priority clearance to an emergency vehicle (ambulance) approaching from any direction.
 
@@ -12,23 +17,6 @@ Designed and simulated in **Xilinx Vivado**, targeting an Artix-7 FPGA (`xc7a100
 - **Clock division** — a 100 MHz board clock is divided down to a ~1 Hz FSM clock via a dedicated counter module
 - **RGB-style LED output** — 16 onboard LEDs map to Red/Yellow/Green/Blue indicators per direction (Blue flags "emergency active" on that approach)
 
-## Repository Structure
-
-```
-.
-├── src/
-│   ├── traffic_top.v      # Top-level module — wires clock divider + FSM to board I/O
-│   ├── traffic_fsm.v      # Core FSM: state transitions, timing, output logic
-│   └── clock_div.v        # 100 MHz -> ~1 Hz clock divider
-├── sim/
-│   └── tb_traffic.v       # Testbench: normal cycling + all 4 emergency cases + priority conflict test
-├── constraints/
-│   └── traffic.xdc        # Pin constraints (clock, reset, switches, LEDs)
-├── docs/
-│   ├── Project_Report.docx
-│   └── Presentation.pptx
-└── README.md
-```
 
 ## Module Overview
 
@@ -64,10 +52,8 @@ Run in Vivado: add `src/` and `sim/` to a project, set `tb_traffic` as the simul
 3. Set `traffic_top` as the top module.
 4. Run Synthesis → Implementation → Generate Bitstream, then program the board.
 
-## Notes
 
-- `.gitignore` excludes Vivado's auto-generated project artifacts (`.cache`, `.runs`, `.sim`, `.ip_user_files`, `.hw`, webtalk logs, etc.) — only hand-written sources, constraints, and documentation are tracked.
 
 ## Acknowledgments
 
-This was developed as a group semester project for the Digital System Design course. This repository is maintained by **Aafia Azhar**, covering [describe your specific contribution here, e.g. FSM design & emergency priority logic / testbench / documentation], with credit to teammates Anoosha Ikram and Areej Aftab for their contributions to the original coursework.
+This was developed as a group semester project for the Digital System Design course. This repository is maintained by **Aafia Azhar**, covering [FSM design & emergency priority logic / documentation], with credit to teammates Anoosha Ikram and Areej Aftab for their contributions to the original coursework.
