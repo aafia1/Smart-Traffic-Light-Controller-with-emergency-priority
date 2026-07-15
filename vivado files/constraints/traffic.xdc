@@ -1,0 +1,33 @@
+## Clock 100 MHz
+set_property PACKAGE_PIN E3 [get_ports {CLK100MHZ}]
+set_property IOSTANDARD LVCMOS33 [get_ports {CLK100MHZ}]
+
+## Reset Button (BTN0)
+set_property PACKAGE_PIN D9 [get_ports {btn_resetn}]
+set_property IOSTANDARD LVCMOS33 [get_ports {btn_resetn}]
+
+## Switches SW0-SW3 -> sw_amb[0-3]
+set_property PACKAGE_PIN J15 [get_ports {sw_amb[0]}]
+set_property PACKAGE_PIN L16 [get_ports {sw_amb[1]}]
+set_property PACKAGE_PIN M13 [get_ports {sw_amb[2]}]
+set_property PACKAGE_PIN R15 [get_ports {sw_amb[3]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {sw_amb[*]}]
+
+## LEDs LD0-LD15 -> led[0..15]
+set_property PACKAGE_PIN H17 [get_ports {led[0]}]
+set_property PACKAGE_PIN K15 [get_ports {led[1]}]
+set_property PACKAGE_PIN J13 [get_ports {led[2]}]
+set_property PACKAGE_PIN N14 [get_ports {led[3]}]
+set_property PACKAGE_PIN R18 [get_ports {led[4]}]
+set_property PACKAGE_PIN V17 [get_ports {led[5]}]
+set_property PACKAGE_PIN U17 [get_ports {led[6]}]
+set_property PACKAGE_PIN U16 [get_ports {led[7]}]
+set_property PACKAGE_PIN V16 [get_ports {led[8]}]
+set_property PACKAGE_PIN T15 [get_ports {led[9]}]
+set_property PACKAGE_PIN U14 [get_ports {led[10]}]
+set_property PACKAGE_PIN T16 [get_ports {led[11]}]
+set_property PACKAGE_PIN V15 [get_ports {led[12]}]
+set_property PACKAGE_PIN V14 [get_ports {led[13]}]
+set_property PACKAGE_PIN V12 [get_ports {led[14]}]
+set_property PACKAGE_PIN V11 [get_ports {led[15]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {led[*]}]
