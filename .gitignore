@@ -1,0 +1,17 @@
+# Vivado project-generated files (do not track — huge and machine-specific)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/incrementalNextEasy/
+.Xil/
+webtalk*
+*.jou
+*.log
+*.str
+*.xpr.orig
+
+# OS files
+.DS_Store
+Thumbs.db
